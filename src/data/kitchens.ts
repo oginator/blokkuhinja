@@ -167,8 +167,7 @@ export const worktopNote = {
 export const specs = [
   { label: "Linija", value: "Od 2 m" },
   { label: "Delovi", value: "Gornji i donji" },
-  { label: "Korpus", value: "Univer 18 mm" },
-  { label: "Kant", value: "ABS" },
+  { label: "Korpus", value: "Svi korpusi su bele boje" },
 ] as const;
 
 export function decorById(id: string) {

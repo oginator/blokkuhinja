@@ -19,7 +19,7 @@ const points = [
   },
   {
     title: "Blok kuhinje",
-    text: "Pet modela, od 2 m, gornji i donji deo. Dezen birate vi. Poručite danas, preuzimanje je za tri dana.",
+    text: "Pet modela, od 2 m, gornji i donji deo. Dezen birate vi. Poručite danas, i ne čekate mesecima. Preuzimanje je za 3-5 radnih dana.",
   },
   {
     title: "Kuhinje po meri",
@@ -40,7 +40,7 @@ export default function AboutPage() {
         Blok kuhinja je mala radionica. Ne jurimo veliki salon. Dvadeset godina radimo isto: sklapamo kuhinje, element po element, dok front ne legne i fuga ne bude ravna.
       </p>
       <p className="mt-4 max-w-2xl leading-8 text-muted">
-        Osnova su blok kuhinje od iverice. Korpus je univer 18 mm, kant je ABS. Pre sečenja dolazimo na merenje, da se vidi da model staje i gde ostaju sudopera, rerna i frižider. {blockPrice.label} je {blockPrice.amount} {blockPrice.included}
+        Osnova su blok kuhinje od iverice. Svi korpusi su bele boje. Pre sečenja dolazimo na merenje, da se vidi da model staje i gde ostaju sudopera, rerna i frižider. {blockPrice.label} je {blockPrice.amount} {blockPrice.included}
       </p>
 
       <div className="mt-10 grid gap-4 md:grid-cols-2">

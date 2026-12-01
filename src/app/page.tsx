@@ -7,13 +7,13 @@ import Link from "next/link";
 const trust = [
   {
     icon: Clock3,
-    title: "Preuzimanje za tri dana",
-    text: "Poručite danas, preuzimanje je za tri dana.",
+    title: "Preuzimanje za 3-5 radnih dana",
+    text: "Poručite danas, i ne čekate mesecima.",
   },
   {
     icon: Layers,
-    title: "Univer 18 mm i ABS kant",
-    text: "Korpus je univer 18 mm, sa ABS kantom.",
+    title: "Beli korpusi",
+    text: "Svi korpusi su bele boje.",
   },
   {
     icon: Ruler,
@@ -36,12 +36,12 @@ const steps = [
   {
     n: "03",
     title: "Izrada i preuzimanje",
-    text: "Sečenje, kantovanje i sklapanje u radionici, pa montaža. Preuzimanje je za tri dana.",
+    text: "Sečenje, kantovanje i sklapanje u radionici, pa montaža. Preuzimanje je za 3-5 radnih dana.",
   },
 ];
 
 const questions = [
-  ["Koliko traje izrada?", "Rok se kaže posle merenja, kad se zna front i da li se ploča naručuje. Farbani front i kamen duže čekaju od univera i laminata."],
+  ["Koliko traje izrada?", "Preuzimanje je za 3-5 radnih dana. Poručite danas, i ne čekate mesecima. Farbani front i kamen mogu da traže duži rok."],
   ["Da li merenje ima smisla dok traju radovi?", "Može, ali konačna mera ide kad su zidovi, pod i priključci na svom mestu. Ako je stan još u malteru, javite u kom je stadijumu."],
   ["Skidate li staru kuhinju?", "Može da se dogovori uz montažu. U upitu napišite da li stara kuhinja ostaje do dana montaže."],
   ["Od čega zavisi cena?", `${blockPrice.label} je ${blockPrice.amount} ${blockPrice.included} ${blockPrice.full}`],
@@ -62,7 +62,7 @@ export default function HomePage() {
           <p className="mt-3 leading-7 text-muted">
             Pored prodaje na malo, radimo i prodaju na veliko. Saradnja je otvorena za firme koje žele da preprodaju naše blok kuhinje, uz popust na količinu.
           </p>
-          <p className="mt-4 font-semibold">Poručite danas, preuzimanje je za tri dana.</p>
+          <p className="mt-4 font-semibold">Poručite danas, i ne čekate mesecima.</p>
           <div className="mt-7 flex flex-wrap gap-3">
             <Link href="/kontakt/" className="rounded-full bg-wood px-5 py-3 text-sm font-semibold text-[#141210] hover:bg-wood-dark">
               Zatraži ponudu

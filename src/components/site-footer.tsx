@@ -12,14 +12,15 @@ export function SiteFooter() {
             <Image src="/img/logo-blok.png" alt="Blok kuhinja" width={475} height={466} className="h-20 w-auto" />
           </Link>
           <p className="mt-4 max-w-xs text-sm leading-6 text-muted">
-            Mala firma od poverenja. Dvadeset godina sklapamo kuhinje. Blok kuhinje od iverice, od 2 m, i kuhinje po meri.{" "}
+            Mala firma od poverenja. Preko 20 godina sklapamo kuhinje. Blok kuhinje od 2 m, kao i kuhinje po meri. Nalazimo se u{" "}
             <a
               href="https://www.google.com/maps/search/?api=1&query=Mladenovac"
               target="_blank"
               rel="noopener noreferrer"
+              aria-label="Mladenovac na Google mapama"
               className="inline-flex items-center gap-1 text-ink hover:text-wood"
             >
-              Mladenovac
+              Mladenovcu
               <MapPin size={14} className="text-[#ea4335]" aria-hidden="true" />
             </a>.
           </p>

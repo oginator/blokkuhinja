@@ -5,7 +5,7 @@ import Image from "next/image";
 
 export const metadata: Metadata = {
   title: "Dezeni i kombinacije",
-  description: "Zlatni hrast, snežni hrast, Sonoma, bela polusjaj i antracit. Dvobojne kombinacije, okov, radna ploča i ABS kantovanje.",
+  description: "Zlatni hrast, snežni hrast, Sonoma, bela polusjaj i antracit. Dvobojne kombinacije, okov i radna ploča.",
   alternates: { canonical: "/dezeni/" },
 };
 
@@ -19,8 +19,8 @@ const quality = [
     text: `Laminat, kompakt, kvarc, kamen ili drvo. ${blockPrice.label} je ${blockPrice.amount} ${blockPrice.included} ${blockPrice.full}`,
   },
   {
-    title: "Kantovanje",
-    text: "Korpus je univer 18 mm, sa ABS kantom. Kant ide uz šemu elementa.",
+    title: "Korpus",
+    text: "Svi korpusi su bele boje.",
   },
 ];
 
