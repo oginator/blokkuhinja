@@ -1,5 +1,6 @@
 import { Reveal } from "@/components/reveal";
 import { blockPrice, kitchens } from "@/data/kitchens";
+import { site } from "@/data/site";
 import { Clock3, Layers, Ruler, Store, Building2 } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
@@ -41,12 +42,12 @@ const steps = [
 ];
 
 const questions = [
-  ["Koliko traje izrada?", "Preuzimanje je za 3-5 radnih dana. Poručite danas, i ne čekate mesecima. Farbani front i kamen mogu da traže duži rok."],
-  ["Da li merenje ima smisla dok traju radovi?", "Može, ali konačna mera ide kad su zidovi, pod i priključci na svom mestu. Ako je stan još u malteru, javite u kom je stadijumu."],
+  ["Koliko traje izrada?", "Preuzimanje je za 3-5 radnih dana. Poručite danas, i ne čekate mesecima kao što se čeka za kuhinje po meri."],
+  ["Da li radite kuhinje po meri?", `Radimo, javite nam se na ${site.phone} kako bi se dogovorili oko detalja.`],
   ["Skidate li staru kuhinju?", "Može da se dogovori uz montažu. U upitu napišite da li stara kuhinja ostaje do dana montaže."],
   ["Od čega zavisi cena?", `${blockPrice.label} je ${blockPrice.amount} ${blockPrice.included} ${blockPrice.full}`],
   ["Kako ide radna ploča?", `${blockPrice.included} ${blockPrice.full}`],
-  ["Radite li i plakare?", "Osnova radionice su blok kuhinje. Plakar u istoj prostoriji može da se doda ako ulazi u isti materijal i isti termin montaže."],
+  ["Radite li i plakare?", `Osnova radionice su blok kuhinje. Plakar može da se odradi po meri, za više informacija nas pozovite na ${site.phone}.`],
 ];
 
 export default function HomePage() {
@@ -167,7 +168,7 @@ export default function HomePage() {
       </section>
 
       <section className="mx-auto max-w-3xl px-5 py-16">
-        <h2 className="text-3xl">Pre nego što zakažete merenje</h2>
+        <h2 className="text-3xl">Pre nego što rezervišete kuhinju</h2>
         <div className="mt-6 divide-y divide-line border-y border-line">
           {questions.map(([question, answer]) => (
             <details key={question} className="group py-4">
