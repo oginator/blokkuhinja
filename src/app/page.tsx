@@ -46,7 +46,7 @@ const questions = [
   ["Da li radite kuhinje po meri?", `Radimo, javite nam se na ${site.phone} kako bi se dogovorili oko detalja.`],
   ["Skidate li staru kuhinju?", "Može da se dogovori uz montažu. U upitu napišite da li stara kuhinja ostaje do dana montaže."],
   ["Od čega zavisi cena?", `${blockPrice.label} je ${blockPrice.amount} ${blockPrice.included} ${blockPrice.full}`],
-  ["Kako ide radna ploča?", `${blockPrice.included} ${blockPrice.full}`],
+  ["Da li može radna ploča da ide preko svih donjih elemenata?", `${blockPrice.included} ${blockPrice.full}`],
   ["Radite li i plakare?", `Osnova radionice su blok kuhinje. Plakar može da se odradi po meri, za više informacija nas pozovite na ${site.phone}.`],
 ];
 
