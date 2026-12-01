@@ -168,6 +168,7 @@ export const specs = [
   { label: "Linija", value: "Od 2 m" },
   { label: "Delovi", value: "Gornji i donji" },
   { label: "Korpus", value: "Svi korpusi su bele boje" },
+  { label: "Kant", value: "PVC" },
 ] as const;
 
 export function decorById(id: string) {

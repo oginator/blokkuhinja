@@ -13,7 +13,7 @@ const trust = [
   {
     icon: Layers,
     title: "Beli korpusi",
-    text: "Svi korpusi su bele boje.",
+    text: "Svi korpusi su bele boje. Kant je PVC.",
   },
   {
     icon: Ruler,
@@ -25,18 +25,18 @@ const trust = [
 const steps = [
   {
     n: "01",
-    title: "Upit",
-    text: "Navedite model, dezen i aparate koje zadržavate. Ako šaljete fotografije, slikajte ceo zid.",
+    title: "Blok kuhinja",
+    text: "Najjeftinija i najbrža.",
   },
   {
     n: "02",
-    title: "Merenje",
-    text: "Zidovi, prozor, radijator, utičnice i mesto dovoda vode. Merenje radimo na adresi.",
+    title: "Kuhinja po meri",
+    text: "Dogovor oko merenja i vremena izrade. Košta dosta skuplje.",
   },
   {
     n: "03",
-    title: "Izrada i preuzimanje",
-    text: "Sečenje, kantovanje i sklapanje u radionici, pa montaža. Preuzimanje je za 3-5 radnih dana.",
+    title: "Preuzimanje",
+    text: "Preuzimanje u roku od 3-5 radnih dana. Prevoz organizujete vi ili mi, dogovor oko doplate.",
   },
 ];
 

@@ -121,7 +121,7 @@ function ModelPanel({ kitchen }: { kitchen: Kitchen }) {
         </div>
       </div>
 
-      <dl className="grid grid-cols-2 gap-px border-t border-line bg-line sm:grid-cols-3">
+      <dl className="grid grid-cols-2 gap-px border-t border-line bg-line sm:grid-cols-4">
         {specs.map((spec) => (
           <div key={spec.label} className="bg-card px-5 py-4">
             <dt className="text-xs tracking-wide text-muted uppercase">{spec.label}</dt>

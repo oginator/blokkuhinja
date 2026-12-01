@@ -15,7 +15,7 @@ export const metadata: Metadata = {
 const points = [
   {
     title: "Sklapanje, ne katalog",
-    text: "Dvadeset godina sklapamo kuhinje: korpus, kant, front i šarke. Svaki element se složi u radionici, pa ide na zid.",
+    text: "Dvadeset godina sklapamo kuhinje: korpus, PVC kant, front i šarke. Svaki element se složi u radionici, pa ide na zid.",
   },
   {
     title: "Blok kuhinje",
@@ -40,7 +40,7 @@ export default function AboutPage() {
         Blok kuhinja je mala radionica. Ne jurimo veliki salon. Dvadeset godina radimo isto: sklapamo kuhinje, element po element, dok front ne legne i fuga ne bude ravna.
       </p>
       <p className="mt-4 max-w-2xl leading-8 text-muted">
-        Osnova su blok kuhinje od iverice. Svi korpusi su bele boje. Pre sečenja dolazimo na merenje, da se vidi da model staje i gde ostaju sudopera, rerna i frižider. {blockPrice.label} je {blockPrice.amount} {blockPrice.included}
+        Osnova su blok kuhinje od iverice. Svi korpusi su bele boje. Kant je PVC. Pre sečenja dolazimo na merenje, da se vidi da model staje i gde ostaju sudopera, rerna i frižider. {blockPrice.label} je {blockPrice.amount} {blockPrice.included}
       </p>
 
       <div className="mt-10 grid gap-4 md:grid-cols-2">

@@ -20,7 +20,7 @@ const quality = [
   },
   {
     title: "Korpus",
-    text: "Svi korpusi su bele boje.",
+    text: "Svi korpusi su bele boje. Kant je PVC.",
   },
 ];
 

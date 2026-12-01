@@ -10,8 +10,8 @@ export const metadata: Metadata = {
 const steps = [
   ["Razgovor", "Koje aparate zadržavate, da li je rerna ugradna, gde je sudopera danas i da li se menja pod ili pločice pre montaže. Ako šaljete fotografije, slikajte ceo zid, ne samo ugao."],
   ["Merenje", "Dužina zida u više visina, jer zidovi nisu uvek paralelni. Beležimo prozor, radijator, dovod vode, odvod, utičnice i visinu do plafona ili spuštenog plafona."],
-  ["Raspored i materijal", "Predlog gde idu sudopera, rerna, frižider i fioke. Vi birate front, kant, radnu ploču i okov. Ponuda nabraja te stavke, da se vidi šta menja cenu."],
-  ["Radionica", "Sečenje korpusa, kantovanje, bušenje za šarke i fioke, sklapanje elemenata. Frontovi koji se farbaju ili naručuju čekaju svoj rok, pa se termin montaže vezuje za to."],
+  ["Raspored i materijal", "Predlog gde idu sudopera, rerna, frižider i fioke. Vi birate front, radnu ploču i okov. Kant je PVC. Ponuda nabraja te stavke, da se vidi šta menja cenu."],
+  ["Radionica", "Sečenje korpusa, PVC kant, bušenje za šarke i fioke, sklapanje elemenata. Frontovi koji se farbaju ili naručuju čekaju svoj rok, pa se termin montaže vezuje za to."],
   ["Montaža", "Elementi se vezuju, niveliraju i pričvršćuju. Zatim ploča, sokl, ručice i podešavanje frontova da fuga bude ravna. Ako je dogovoreno, stara kuhinja se skida pre toga."],
 ];
 
